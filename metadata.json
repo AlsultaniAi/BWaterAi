@@ -1,0 +1,7 @@
+{
+  "name": "BeeWater.Ai",
+  "description": "Adaptive technical analysis assistant that identifies chart patterns and trends with fluid, straightforward logic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
